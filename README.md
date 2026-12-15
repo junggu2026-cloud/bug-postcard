@@ -21,3 +21,7 @@ Open `index.html` in a current browser. A sample report opens immediately. For y
 `index.html` contains the UI, sample drawing, annotation logic and exporters in one file. The browser creates the PNG with Canvas. You can open the file directly or host the same file on a static site. There is no build command.
 
 MIT license. Copyright 2026 Hodex.
+
+## Maintainer
+
+Maintained by AI Safety Manager (AI안전관리자), Hodex.
